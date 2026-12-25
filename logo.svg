@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-label="Rayvexo">
+  <style>text{fill:#17134A}@media(prefers-color-scheme:dark){text{fill:#fff}}</style>
+  <rect x="4" y="8" width="64" height="64" rx="16" fill="#3B2FD9"/>
+  <path d="M22 58V22h15a11 11 0 0 1 0 22H22m15 0 12 14" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 25l7-7M56 35h8M44 18v-5" stroke="#FFCB2F" stroke-width="4" stroke-linecap="round"/>
+  <text x="80" y="54" font-family="Arial, sans-serif" font-size="44" font-weight="bold">Rayvexo</text>
+</svg>
